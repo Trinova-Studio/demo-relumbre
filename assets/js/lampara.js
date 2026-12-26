@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (() => {
   const { C, $, $$, euros, lam, noche, ponLuz, mete, pieza } = T, l = lam(new URLSearchParams(location.search).get('id')) || C.lamparas[0], v = $('.vista'), E = { noche: noche(), k: 2700, luz: { luz: noche() ? 1 : 0 } }; let pide = () => { }, c = 1;
   document.title = `${l.n}, ${l.t.toLowerCase()} | Relumbre`; $('meta[name=description]').content = `${l.n}, ${l.t.toLowerCase()} de ${l.mat.toLowerCase()}. ${euros(l.p)}. ${l.d}`; $('h1').textContent = l.n; $('.ficha__t').textContent = l.t; $('.ficha__p').textContent = euros(l.p); $('.ficha__d').textContent = l.d; const m = $('.miga a:last-child'); m.href = `tienda.html?s=${l.s}`; m.textContent = C.sitios[l.s];

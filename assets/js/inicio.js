@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (() => {
   const { C, $, $$, euros, lam, url, mem, noche, ponLuz, mete, avisa, pieza } = T, L = ['luna', 'halo', 'seta', 'vara'], sala = $('.sala'), calma = matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* La sala */

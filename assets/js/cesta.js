@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (() => {
   const { C, $, $$, euros, lam, url, cambia, total, vacia, pieza } = T, ul = $('.lineas'), f = $('#pedido'); let hecho = false; const casa = () => f.elements.entrega.value === 'casa', porte = () => !casa() || total() >= C.envio.gratis ? 0 : C.envio.precio;
   function pinta() {

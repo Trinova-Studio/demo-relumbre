@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Luz en directo. Cada lámpara se renderizó sola, en luz lineal; aquí se suman con su intensidad y su tono.
    Solo se dibuja cuando algo cambia: en reposo no gasta nada. */
 (() => {

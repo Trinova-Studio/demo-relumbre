@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 // Catálogo de muestra: marca, precios y medidas inventados para la demo.
 window.CATALOGO = {
   sitios: { techo: 'Techo', mesa: 'Mesa', pie: 'Pie', pared: 'Pared' },
